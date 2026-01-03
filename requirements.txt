@@ -8,7 +8,7 @@ pydub==0.25.1
 python-dotenv==1.0.1
 pytubefix==6.5.2
 SpeechRecognition==3.9.0
-torch==2.2.1
+torch==2.8.0
 torchaudio==2.2.1
 torchvision==0.17.1
 whisperx==3.1.5
